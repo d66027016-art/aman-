@@ -34,7 +34,7 @@ export const siteContent = {
   },
   footer: {
     description:
-      'A creative media studio based in Jaipur, India — crafting graphic design, video editing, and content creation for brands that want to stand out.',
+      'A creative media studio based in Jaipur, India — crafting script writing, video shoots, editing, motion video, and AI-powered video production for brands that want to stand out.',
     copyrightPrefix: 'Viwix Media. All rights reserved.',
     locationLine: 'Jaipur, Rajasthan, India',
   },

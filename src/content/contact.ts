@@ -2,7 +2,7 @@ export const contactPageContent = {
   seo: {
     title: 'Contact — Viwix Media | Jaipur, India',
     description:
-      'Start a graphic design, video editing, or content creation project with Viwix Media in Jaipur, India. Send your enquiry directly on WhatsApp.',
+      'Start a script writing, video shoot, editing, motion video, or AI video project with Viwix Media in Jaipur, India. Send your enquiry directly on WhatsApp.',
     ogImage: 'https://viwixmedia.in/logo.png',
     url: 'https://viwixmedia.in/contact',
   },
@@ -18,10 +18,12 @@ export const contactPageContent = {
     serviceLabel: 'Service Needed',
     servicePlaceholder: 'Select a service',
     serviceOptions: [
-      'Graphic Design',
+      'Script Writing',
+      'Video Shoot',
       'Video Editing',
-      'Content Creation',
-      'Multiple Services / Retainer',
+      'Motion Video',
+      'Made Video with AI',
+      'Full Production / Multiple Services',
     ],
     budgetLabel: 'Budget Range (Optional)',
     budgetPlaceholder: 'Select a range (optional)',

@@ -15,7 +15,7 @@ export const homeContent = {
   seo: {
     title: 'Viwix Media — Creative Media Studio in Jaipur, India',
     description:
-      'Viwix Media is a creative studio based in Jaipur, India offering graphic design, video editing, and content creation for modern brands.',
+      'Viwix Media is a creative studio based in Jaipur, India offering script writing, video shoots, video editing, motion video, and AI video production for modern brands.',
     ogImage: 'https://viwixmedia.in/logo.png',
     url: 'https://viwixmedia.in/',
   },
@@ -23,7 +23,7 @@ export const homeContent = {
     eyebrow: 'Creative media studio — Jaipur, India',
     headline: 'Make Your Brand Matter.',
     subtitle:
-      'We partner with ambitious founders and growing businesses to shape visual identities, edit high-retention video, and build content that earns attention.',
+      'We partner with ambitious founders and growing businesses to write sharp scripts, shoot and edit high-retention video, craft motion visuals, and produce next-gen AI videos.',
     primaryCta: {
       label: 'Start a Project',
       href: '/contact',
@@ -37,41 +37,41 @@ export const homeContent = {
     eyebrow: '01 / What We Do',
     heading: 'Disciplines built for modern attention.',
     intro:
-      'Three focused creative services designed to give your brand a cohesive look, voice, and presence across every screen.',
+      'End-to-end video and creative production — from script writing and on-location shoots to editing, motion video, and AI-crafted visuals.',
     items: [
       {
         number: '01',
-        title: 'Graphic Design',
+        title: 'Script Writing & Video Shoot',
         description:
-          'Distinctive visual systems and campaign assets engineered for clarity, recall, and consistency.',
+          'Strong hooks, structured storytelling, and clean camera production that capture your brand authentically.',
         capabilities: [
-          'Brand identity & visual systems',
-          'Social media & campaign creatives',
-          'Pitch decks & editorial layouts',
-          'Thumbnails, posters & print collateral',
+          'Hook-driven script writing & concepts',
+          'Storyboarding & shot-list planning',
+          'On-location video shoots in Jaipur',
+          'Lighting, framing & direction',
         ],
       },
       {
         number: '02',
-        title: 'Video Editing',
+        title: 'Editing & Motion Video',
         description:
-          'Paced, story-driven edits with crisp sound design and motion polish that keep viewers watching.',
+          'Paced, story-driven edits with crisp sound design and dynamic motion graphics that keep viewers watching.',
         capabilities: [
           'Short-form Reels, Shorts & vertical cuts',
           'Long-form YouTube & brand storytelling',
+          'Motion video & kinetic typography',
           'Color grading & clean sound design',
-          'Motion graphics & kinetic typography',
         ],
       },
       {
         number: '03',
-        title: 'Content Creation',
+        title: 'AI Video & Content Creation',
         description:
-          'End-to-end creative direction and production tailored to turn passive scrollers into loyal audiences.',
+          'Next-generation AI video production paired with creative direction to turn passive scrollers into loyal audiences.',
         capabilities: [
+          'Videos made with AI for brands & ads',
+          'AI-assisted visual concepts & scenes',
           'Content strategy & creative direction',
-          'Scriptwriting & hook structuring',
-          'Brand-aligned visual storytelling',
           'Platform-native launch campaigns',
         ],
       },

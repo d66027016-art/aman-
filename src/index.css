@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-royal: #3459D8;
+  --color-indigo-deep: #243CA8;
+  --color-violet-accent: #6B48EF;
+  --color-ink: #0D0F17;
+  --color-muted: #555B6E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+}
+
+.gradient-text {
+  background: linear-gradient(120deg, #243CA8 0%, #3459D8 48%, #6B48EF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #243CA8 0%, #3459D8 50%, #6B48EF 100%);
+}
+
+.gradient-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(52, 89, 216, 0.35) 0%, rgba(107, 72, 239, 0.25) 50%, rgba(13, 15, 23, 0.06) 100%);
+}
+
+.gradient-border-left {
+  border-left: 3px solid transparent;
+  border-image: linear-gradient(180deg, #3459D8 0%, #6B48EF 100%) 1;
+}
+
+/* Subtle scroll reveal (progressive: SSR content stays visible without JS) */
+.reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
